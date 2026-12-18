@@ -1,0 +1,73 @@
+{
+  "run": {
+    "stage": 2,
+    "task": "tooth landmark prediction",
+    "landmark_order": [
+      "Mesial",
+      "Distal",
+      "Cusp",
+      "Facial",
+      "Lingual"
+    ],
+    "model_components": [
+      "backbone_point",
+      "backbone_global",
+      "semantic_branch_point",
+      "semantic_branch_global",
+      "offset_branch",
+      "transformer_encoder",
+      "merge",
+      "heat_decoder",
+      "decoder_1",
+      "decoder_2",
+      "prob_out",
+      "heat_out"
+    ]
+  },
+  "training_progress": {
+    "epoch": 2,
+    "optimizer_steps": 30404,
+    "training_samples_per_epoch": 15202,
+    "batch_size": 1,
+    "note": "30,404 optimizer steps = 2 epochs x 15,202 samples"
+  },
+  "metrics": {
+    "validation_loss": 0.1967943296141443
+  },
+  "optimizer": {
+    "learning_rate": 3.716793900341095e-05,
+    "beta1_current": 0.9154500635381135,
+    "beta2": 0.999,
+    "eps": 1e-08,
+    "weight_decay": 0.0001
+  },
+  "lr_schedule": {
+    "type": "one-cycle (cyclic momentum)",
+    "initial_lr": 4e-06,
+    "max_lr": 0.0001,
+    "min_lr": 4e-10,
+    "current_phase": "warmup",
+    "warmup_progress": 0.3455
+  },
+  "checkpoints": [
+    {
+      "file": "best_stage2.pth",
+      "role": "best",
+      "epoch": 2,
+      "validation_loss": 0.196794
+    },
+    {
+      "file": "best_stage2_1.pth",
+      "role": "best",
+      "epoch": 2,
+      "validation_loss": 0.196794
+    },
+    {
+      "file": "last_stage2.pth",
+      "role": "last",
+      "epoch": 2,
+      "validation_loss": 0.196794
+    }
+  ],
+  "checkpoint_consistency": "Weights and optimizer state are identical in all three files; best and last coincide at epoch 2."
+}

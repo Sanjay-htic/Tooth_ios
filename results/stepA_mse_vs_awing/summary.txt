@@ -1,0 +1,87 @@
+Validation teeth: 2538 | landmarks: 12690 | DBSCAN eps 1.05, min_samples 30
+
+== 1. Overall error by decoding ==
+s2_mse_300         argmax       mean 0.579 | median 0.382 | <=1mm  86.8% | <=2mm  97.0% | >2mm  3.0% | n=12690
+s2_mse_300         soft_r1_t50  mean 0.585 | median 0.395 | <=1mm  88.0% | <=2mm  97.1% | >2mm  2.9% | n=12690
+s2_mse_300         soft_r2_t50  mean 0.576 | median 0.392 | <=1mm  88.7% | <=2mm  97.3% | >2mm  2.7% | n=12690
+s2_mse_300         soft_r2_t0   mean 0.699 | median 0.561 | <=1mm  87.5% | <=2mm  97.3% | >2mm  2.7% | n=12690
+
+s2_awing_wm_300    argmax       mean 0.614 | median 0.387 | <=1mm  85.2% | <=2mm  96.3% | >2mm  3.7% | n=12690
+s2_awing_wm_300    soft_r1_t50  mean 0.619 | median 0.396 | <=1mm  86.4% | <=2mm  96.4% | >2mm  3.6% | n=12690
+s2_awing_wm_300    soft_r2_t50  mean 0.601 | median 0.394 | <=1mm  87.5% | <=2mm  96.7% | >2mm  3.3% | n=12690
+s2_awing_wm_300    soft_r2_t0   mean 0.766 | median 0.612 | <=1mm  85.3% | <=2mm  96.7% | >2mm  3.3% | n=12690
+
+ensemble           argmax       mean 0.567 | median 0.361 | <=1mm  87.1% | <=2mm  97.0% | >2mm  3.0% | n=12690
+ensemble           soft_r1_t50  mean 0.582 | median 0.384 | <=1mm  87.9% | <=2mm  97.0% | >2mm  3.0% | n=12690
+ensemble           soft_r2_t50  mean 0.572 | median 0.384 | <=1mm  88.8% | <=2mm  97.3% | >2mm  2.7% | n=12690
+ensemble           soft_r2_t0   mean 0.722 | median 0.584 | <=1mm  86.9% | <=2mm  97.2% | >2mm  2.8% | n=12690
+
+== 2. Mean error (argmax) per landmark and tooth type ==
+                   type        Mesial   Distal     Cusp   Facial  Lingual      all  >2mm%
+s2_mse_300         incisor      0.917    0.707    0.334    0.358    0.373    0.538    2.8
+s2_mse_300         canine       0.765    0.497    0.422    0.451    0.498    0.527    2.2
+s2_mse_300         premolar     0.693    0.658    0.330    0.385    0.387    0.490    1.6
+s2_mse_300         molar        0.901    0.827    0.596    0.676    0.590    0.718    4.8
+s2_mse_300         all          0.831    0.701    0.426    0.476    0.461    0.579    3.0
+
+s2_awing_wm_300    incisor      1.007    0.755    0.315    0.356    0.378    0.562    3.0
+s2_awing_wm_300    canine       0.778    0.486    0.388    0.434    0.524    0.522    2.3
+s2_awing_wm_300    premolar     0.728    0.677    0.305    0.406    0.424    0.508    2.3
+s2_awing_wm_300    molar        0.958    0.937    0.635    0.778    0.675    0.797    6.3
+s2_awing_wm_300    all          0.885    0.751    0.421    0.510    0.502    0.614    3.7
+
+== 3. Failures (> 2 mm, argmax) by cause ==
+s2_mse_300: 381 failures (3.0% of landmarks)
+    along_edge           190  (49.9%)
+    other                 61  (16.0%)
+    two_peaks             56  (14.7%)
+    swap_Mesial           23  ( 6.0%)
+    drift_to_edge         19  ( 5.0%)
+    swap_Distal           17  ( 4.5%)
+    query_mixup            5  ( 1.3%)
+    swap_Cusp              5  ( 1.3%)
+    swap_Facial            3  ( 0.8%)
+    swap_Lingual           2  ( 0.5%)
+    Mesial    failures: 160
+    Distal    failures: 101
+    Cusp      failures: 58
+    Facial    failures: 32
+    Lingual   failures: 30
+s2_awing_wm_300: 474 failures (3.7% of landmarks)
+    along_edge           175  (36.9%)
+    two_peaks            139  (29.3%)
+    other                 52  (11.0%)
+    query_mixup           36  ( 7.6%)
+    swap_Mesial           25  ( 5.3%)
+    drift_to_edge         19  ( 4.0%)
+    swap_Distal           18  ( 3.8%)
+    swap_Lingual           5  ( 1.1%)
+    swap_Cusp              3  ( 0.6%)
+    swap_Facial            2  ( 0.4%)
+    Mesial    failures: 197
+    Distal    failures: 126
+    Cusp      failures: 67
+    Facial    failures: 38
+    Lingual   failures: 46
+Overlap: both fail 252 | only s2_mse_300 129 | only s2_awing_wm_300 222
+Best-of-both (oracle choice per landmark): mean 0.459 | median 0.281 | <=1mm  90.7% | <=2mm  98.0% | >2mm  2.0% | n=12690
+
+== 4. Heat-map shape ==
+s2_mse_300         peak 0.817 | faces above half peak: median 137, mean 153 | heat at true landmark / peak: median 0.87
+s2_awing_wm_300    peak 0.886 | faces above half peak: median 157, mean 178 | heat at true landmark / peak: median 0.88
+
+== 5. DBSCAN step (global jaw context) ==
+s2_mse_300: clusters per jaw median 15 (teeth in jaw median 14); fallback (<=6 clusters, no global context) 0.0% of teeth
+    chosen cluster is mostly this tooth: 98.5% | purity median 0.98, <0.5 for 1.6% | recall median 0.97, <0.5 for 0.1%
+    tooth mean error when cluster clean (purity & recall >= 0.8, 2469 teeth): 0.568 mm | otherwise (69 teeth): 0.956 mm
+s2_awing_wm_300: clusters per jaw median 15 (teeth in jaw median 14); fallback (<=6 clusters, no global context) 0.0% of teeth
+    chosen cluster is mostly this tooth: 98.9% | purity median 0.98, <0.5 for 1.3% | recall median 0.97, <0.5 for 0.1%
+    tooth mean error when cluster clean (purity & recall >= 0.8, 2476 teeth): 0.604 mm | otherwise (62 teeth): 0.994 mm
+
+== 6. Mesial / Distal error vs distance of the true landmark from the crop edge ==
+  Mesial: 0-0.25 mm: 84.4% of pts | 0.25-0.5 mm:  8.9% of pts | 0.5-1.0 mm:  4.0% of pts | 1.0-2.0 mm:  1.8% of pts | 2.0-inf mm:  0.9% of pts
+    s2_mse_300         0.79 | 0.96 | 1.19 | 1.07 | 0.94
+    s2_awing_wm_300    0.85 | 1.05 | 1.09 | 1.11 | 0.76
+  Distal: 0-0.25 mm: 77.4% of pts | 0.25-0.5 mm: 11.3% of pts | 0.5-1.0 mm:  7.2% of pts | 1.0-2.0 mm:  2.6% of pts | 2.0-inf mm:  1.5% of pts
+    s2_mse_300         0.67 | 0.70 | 0.77 | 1.07 | 1.16
+    s2_awing_wm_300    0.71 | 0.80 | 0.85 | 1.21 | 1.10

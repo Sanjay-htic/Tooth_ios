@@ -1,0 +1,20 @@
+# Conda env "tooth" (Python 3.11, CUDA 12.8). Install PyTorch first:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+vtk==9.7.2
+trimesh==5.2.5
+networkx==3.6.1
+matplotlib==3.11.2
+tensorboard==2.22.0
+tqdm==4.70.1
+
+# Not pip-installable - clone next to this repo (same parent folder):
+#   git clone https://github.com/sikingbo/ToothLDNet.git      (used: commit d84459c, unmodified)
+# Expected workspace layout:
+#   <workspace>/Tooth_ios/        this repo
+#   <workspace>/ToothLDNet/       official code (models, matcher, losses)
+#   <workspace>/dataset/dataset/  IOSLandmarks-1k + generated data
+#   <workspace>/checkpoints/      model weights
+# Paths can be overridden with TOOTHLD_DATA_ROOT and TOOTHLDNET_ROOT.

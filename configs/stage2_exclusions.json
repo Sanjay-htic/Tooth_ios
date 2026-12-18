@@ -1,0 +1,31 @@
+{
+  "description": "Stage 2 samples to skip. Mesh tooth labels and annotation FDI numbers disagree (whole scans), or a landmark lies > 2 mm from its tooth crop (single teeth). Generated from geodesic_summary.json snap distances.",
+  "snap_threshold_mm": 2.0,
+  "excluded_scans": [
+    "01_6cd3bcc49ff0_lower",
+    "02_4af41b210ae0_upper",
+    "02_b21bdcc2f14b_lower"
+  ],
+  "excluded_teeth": [
+    {
+      "scan_id": "00_9be5211bde4f_lower",
+      "tooth": "31",
+      "max_snap_mm": 2.45
+    },
+    {
+      "scan_id": "00_9be5211bde4f_lower",
+      "tooth": "32",
+      "max_snap_mm": 2.72
+    },
+    {
+      "scan_id": "00_9be5211bde4f_lower",
+      "tooth": "41",
+      "max_snap_mm": 2.36
+    },
+    {
+      "scan_id": "00_9be5211bde4f_lower",
+      "tooth": "42",
+      "max_snap_mm": 2.82
+    }
+  ]
+}

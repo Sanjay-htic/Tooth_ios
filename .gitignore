@@ -1,0 +1,36 @@
+# --- Data, weights and outputs (kept outside the repo or ignored) ---
+dataset/
+*.zip
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.vtp
+*.stl
+*.ply
+*.obj
+events.out.tfevents.*
+runs/
+lightning_logs/
+logs/
+*.log
+
+# --- Documents and images ---
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# --- Third-party clones (see requirements.txt) ---
+ToothLDNet/
+AdaptiveWingLoss/
+
+# --- Python / editor ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp

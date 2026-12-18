@@ -1,0 +1,28 @@
+
+
+-----------------------------------------------------------
+OVERALL TOOTH-WISE RESULTS
+-----------------------------------------------------------
+
+Mean tooth-wise IoU          : 0.863413
+
+Mean tooth-wise IoU (%)      : 86.34%
+
+Median tooth-wise IoU        : 0.892690
+
+Median tooth-wise IoU (%)    : 89.27%
+
+Standard deviation           : 0.126867
+
+Minimum tooth-wise IoU       : 0.000000
+
+Maximum tooth-wise IoU       : 0.951833
+
+-----------------------------------------------------------
+SCAN-WISE RESULTS
+-----------------------------------------------------------
+
+Mean scan-wise IoU           : 0.863649
+
+Mean scan-wise IoU (%)       : 86.36%
+

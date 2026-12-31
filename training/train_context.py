@@ -24,7 +24,7 @@ import random
 import argparse
 from functools import lru_cache
 from types import SimpleNamespace
-
+import open3d 
 import numpy as np
 import torch
 import torch.nn as nn

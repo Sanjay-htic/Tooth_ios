@@ -1,34 +1,3 @@
-"""Tooth-query mask decoder, adapted from Mask2Former and Mask3D (both MIT licence).
-
-Ported pieces (behaviour kept, only shapes adapted from images / sparse voxels to
-the jaw's mesh faces):
-  SelfAttentionLayer, CrossAttentionLayer, FFNLayer, MLP
-      Mask2Former  mask2former/modeling/transformer_decoder/mask2former_transformer_decoder.py
-      (post-norm, dropout 0, xavier init)
-  forward loop: prediction from the learnable queries, then per layer
-      masked cross-attention -> self-attention -> FFN -> prediction heads;
-      attention mask = previous mask sigmoid < 0.5, detached, rows with no
-      foreground un-masked; deep supervision on every prediction
-      Mask2Former  MultiScaleMaskedTransformerDecoder.forward / forward_prediction_heads
-  mask = mask_embed(query) . mask_features(face);  mask_features = 1x1 projection
-      Mask3D       models/mask3d.py (mask_features_head, mask_module)
-  Fourier position encoding of the coordinates, normalised to the jaw's bounding
-  box, added to the keys only
-      Mask3D       models/position_embedding.py (PositionEmbeddingCoordsSine, fourier,
-                   normalize_pos_enc=true, gauss_scale=1.0, d_pos=mask_dim)
-  sigmoid_ce_loss, dice_loss (sum over masks / number of masks)
-      Mask2Former  mask2former/modeling/criterion.py
-  loss weights: mask 5, dice 5, class 2
-      Mask2Former  configs/coco/instance-segmentation/maskformer2_R50_bs16_50ep.yaml
-
-Deliberate differences, because teeth have a fixed anatomical order:
-  * one query per tooth position (16), matched to its position by the FDI label
-    instead of Hungarian matching (no unordered instances to assign)
-  * "class" head = one presence logit per query (tooth present / missing), BCE
-  * one feature level (the jaw branch output), so no level embedding / round robin
-  * a jaw-type embedding (upper / lower) is added to the query content
-  * the loss uses all ~10,000 jaw faces (Mask3D: num_points -1), no point sampling
-"""
 import math
 from typing import Optional
 

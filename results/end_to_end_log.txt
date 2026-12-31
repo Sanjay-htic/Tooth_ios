@@ -1,0 +1,206 @@
+Stage 1: stage1_run1, epoch 45
+Stage 2: ctx_E1_full (E1), best checkpoint, epoch 14
+Baseline: s2_mse_full, best checkpoint, epoch 14
+182 validation scans, 0 already done, device cuda
+[1/182] 00_0d54de809034_lower: stage1 crops 14, mask crops 14 | 13 s | eta 40 min
+[2/182] 00_0d54de809034_upper: stage1 crops 14, mask crops 14 | 13 s | eta 39 min
+[3/182] 00_0e0112e875dc_lower: stage1 crops 14, mask crops 14 | 13 s | eta 38 min
+[4/182] 00_0e0112e875dc_upper: stage1 crops 14, mask crops 14 | 13 s | eta 38 min
+[5/182] 00_10ecbdb5874e_lower: stage1 crops 14, mask crops 14 | 12 s | eta 38 min
+[6/182] 00_10ecbdb5874e_upper: stage1 crops 14, mask crops 14 | 12 s | eta 37 min
+[7/182] 00_19c1cab9a939_lower: stage1 crops 14, mask crops 14 | 13 s | eta 37 min
+[8/182] 00_19c1cab9a939_upper: stage1 crops 14, mask crops 14 | 13 s | eta 37 min
+[9/182] 00_1f34e4ef62bc_lower: stage1 crops 14, mask crops 14 | 13 s | eta 36 min
+[10/182] 00_1f34e4ef62bc_upper: stage1 crops 14, mask crops 14 | 13 s | eta 36 min
+[11/182] 00_230db7cee2d6_lower: stage1 crops 14, mask crops 14 | 12 s | eta 36 min
+[12/182] 00_230db7cee2d6_upper: stage1 crops 14, mask crops 14 | 11 s | eta 35 min
+[13/182] 00_2324901ad3d8_lower: stage1 crops 14, mask crops 14 | 13 s | eta 35 min
+[14/182] 00_2324901ad3d8_upper: stage1 crops 14, mask crops 14 | 13 s | eta 35 min
+[15/182] 00_24e7afe39be9_lower: stage1 crops 14, mask crops 14 | 14 s | eta 35 min
+[16/182] 00_2a5abddfc56b_lower: stage1 crops 13, mask crops 14 | 15 s | eta 35 min
+[17/182] 00_2a5abddfc56b_upper: stage1 crops 14, mask crops 14 | 14 s | eta 35 min
+[18/182] 00_2dd17104c5a4_lower: stage1 crops 14, mask crops 14 | 13 s | eta 35 min
+[19/182] 00_2e51a60d36ed_upper: stage1 crops 14, mask crops 14 | 14 s | eta 35 min
+[20/182] 00_325ea963d9d3_lower: stage1 crops 14, mask crops 14 | 14 s | eta 35 min
+[21/182] 00_325ea963d9d3_upper: stage1 crops 14, mask crops 14 | 14 s | eta 35 min
+[22/182] 00_338b1c196f1a_lower: stage1 crops 14, mask crops 14 | 15 s | eta 35 min
+[23/182] 00_338b1c196f1a_upper: stage1 crops 14, mask crops 14 | 15 s | eta 35 min
+[24/182] 00_3830786eefbc_lower: stage1 crops 13, mask crops 14 | 14 s | eta 35 min
+[25/182] 00_3830786eefbc_upper: stage1 crops 13, mask crops 14 | 14 s | eta 35 min
+[26/182] 00_3b14f7b4ef6e_lower: stage1 crops 14, mask crops 14 | 14 s | eta 34 min
+[27/182] 00_3b14f7b4ef6e_upper: stage1 crops 14, mask crops 14 | 14 s | eta 34 min
+[28/182] 00_421a062fd0b5_lower: stage1 crops 13, mask crops 14 | 14 s | eta 34 min
+[29/182] 00_421a062fd0b5_upper: stage1 crops 14, mask crops 14 | 15 s | eta 34 min
+[30/182] 00_432ab17f537b_lower: stage1 crops 13, mask crops 14 | 13 s | eta 34 min
+[31/182] 00_432ab17f537b_upper: stage1 crops 14, mask crops 14 | 14 s | eta 34 min
+[32/182] 00_45f41043c577_lower: stage1 crops 14, mask crops 14 | 13 s | eta 34 min
+[33/182] 00_46a680e3b7c3_lower: stage1 crops 14, mask crops 14 | 15 s | eta 33 min
+[34/182] 00_5046811e9445_lower: stage1 crops 14, mask crops 14 | 14 s | eta 33 min
+[35/182] 00_5046811e9445_upper: stage1 crops 14, mask crops 14 | 14 s | eta 33 min
+[36/182] 00_5bb929f2b696_lower: stage1 crops 13, mask crops 14 | 14 s | eta 33 min
+[37/182] 00_60bf5d014629_upper: stage1 crops 14, mask crops 14 | 15 s | eta 33 min
+[38/182] 00_65f4a3583a91_lower: stage1 crops 13, mask crops 14 | 16 s | eta 33 min
+[39/182] 00_65f4a3583a91_upper: stage1 crops 14, mask crops 14 | 17 s | eta 33 min
+[40/182] 00_69eb3e36c38a_lower: stage1 crops 14, mask crops 14 | 13 s | eta 32 min
+[41/182] 00_69eb3e36c38a_upper: stage1 crops 14, mask crops 14 | 13 s | eta 32 min
+[42/182] 00_6b0900dcef7b_lower: stage1 crops 14, mask crops 14 | 15 s | eta 32 min
+[43/182] 00_6b0900dcef7b_upper: stage1 crops 14, mask crops 14 | 15 s | eta 32 min
+[44/182] 00_6dd39565c7fa_upper: stage1 crops 14, mask crops 14 | 15 s | eta 32 min
+[45/182] 00_6f1e05bd6eb8_lower: stage1 crops 14, mask crops 14 | 13 s | eta 31 min
+[46/182] 00_6f1e05bd6eb8_upper: stage1 crops 14, mask crops 14 | 13 s | eta 31 min
+[47/182] 00_75c2cc69b60d_upper: stage1 crops 14, mask crops 14 | 15 s | eta 31 min
+[48/182] 00_763f3283df19_upper: stage1 crops 14, mask crops 14 | 14 s | eta 31 min
+[49/182] 00_77b456511bcd_lower: stage1 crops 14, mask crops 14 | 15 s | eta 31 min
+[50/182] 00_77b456511bcd_upper: stage1 crops 14, mask crops 14 | 14 s | eta 30 min
+[51/182] 00_7c6ca0b5d8e3_upper: stage1 crops 14, mask crops 14 | 14 s | eta 30 min
+[52/182] 00_7cf3e9331cb5_lower: stage1 crops 14, mask crops 14 | 14 s | eta 30 min
+[53/182] 00_8728e3e776a1_lower: stage1 crops 14, mask crops 14 | 14 s | eta 30 min
+[54/182] 00_8728e3e776a1_upper: stage1 crops 14, mask crops 14 | 14 s | eta 29 min
+[55/182] 00_896d540563a0_lower: stage1 crops 13, mask crops 14 | 13 s | eta 29 min
+[56/182] 00_896d540563a0_upper: stage1 crops 14, mask crops 14 | 12 s | eta 29 min
+[57/182] 00_987e75e28a99_lower: stage1 crops 14, mask crops 14 | 12 s | eta 29 min
+[58/182] 00_98d2e6893049_upper: stage1 crops 14, mask crops 14 | 12 s | eta 28 min
+[59/182] 00_992f84e509ab_lower: stage1 crops 14, mask crops 14 | 13 s | eta 28 min
+[60/182] 00_992f84e509ab_upper: stage1 crops 14, mask crops 14 | 13 s | eta 28 min
+[61/182] 00_9a1558632001_upper: stage1 crops 14, mask crops 14 | 13 s | eta 28 min
+[62/182] 00_a01853b3f038_upper: stage1 crops 14, mask crops 14 | 15 s | eta 27 min
+[63/182] 00_a4f657549dc7_lower: stage1 crops 14, mask crops 14 | 13 s | eta 27 min
+[64/182] 00_a4f657549dc7_upper: stage1 crops 14, mask crops 14 | 13 s | eta 27 min
+[65/182] 00_a5bed2a3588a_lower: stage1 crops 14, mask crops 14 | 14 s | eta 27 min
+[66/182] 00_a5bed2a3588a_upper: stage1 crops 14, mask crops 14 | 15 s | eta 27 min
+[67/182] 00_a6031064c7f0_lower: stage1 crops 14, mask crops 14 | 13 s | eta 26 min
+[68/182] 00_a6031064c7f0_upper: stage1 crops 13, mask crops 14 | 13 s | eta 26 min
+[69/182] 00_b150f6af8c8f_lower: stage1 crops 14, mask crops 14 | 15 s | eta 26 min
+[70/182] 00_b5cea9e5c2b9_lower: stage1 crops 13, mask crops 14 | 18 s | eta 26 min
+[71/182] 00_b860fd8b849e_lower: stage1 crops 14, mask crops 14 | 15 s | eta 25 min
+[72/182] 00_b860fd8b849e_upper: stage1 crops 14, mask crops 14 | 15 s | eta 25 min
+[73/182] 00_bb37fe1426be_lower: stage1 crops 14, mask crops 14 | 15 s | eta 25 min
+[74/182] 00_bc62d1858428_lower: stage1 crops 14, mask crops 14 | 14 s | eta 25 min
+[75/182] 00_c521ff793cc8_upper: stage1 crops 14, mask crops 14 | 14 s | eta 25 min
+[76/182] 00_cf45417c359d_upper: stage1 crops 14, mask crops 14 | 15 s | eta 24 min
+[77/182] 00_d0e167d2a690_lower: stage1 crops 14, mask crops 14 | 14 s | eta 24 min
+[78/182] 00_d0e167d2a690_upper: stage1 crops 14, mask crops 14 | 13 s | eta 24 min
+[79/182] 00_d57d1d3368d9_lower: stage1 crops 14, mask crops 14 | 14 s | eta 24 min
+[80/182] 00_d57d1d3368d9_upper: stage1 crops 14, mask crops 14 | 14 s | eta 24 min
+[81/182] 00_d8abd6c4a73c_lower: stage1 crops 14, mask crops 14 | 14 s | eta 23 min
+[82/182] 00_d8abd6c4a73c_upper: stage1 crops 14, mask crops 14 | 14 s | eta 23 min
+[83/182] 00_d8de8a48e7b5_lower: stage1 crops 14, mask crops 14 | 14 s | eta 23 min
+[84/182] 00_d8de8a48e7b5_upper: stage1 crops 14, mask crops 14 | 13 s | eta 23 min
+[85/182] 00_dab693e56a6c_lower: stage1 crops 14, mask crops 14 | 15 s | eta 22 min
+[86/182] 00_dab693e56a6c_upper: stage1 crops 14, mask crops 14 | 15 s | eta 22 min
+[87/182] 00_dbf39f97cf1f_upper: stage1 crops 14, mask crops 14 | 14 s | eta 22 min
+[88/182] 00_ddfa5622ab9c_lower: stage1 crops 14, mask crops 14 | 13 s | eta 22 min
+[89/182] 00_df5d10502813_lower: stage1 crops 14, mask crops 14 | 14 s | eta 21 min
+[90/182] 00_ec78f70628b1_upper: stage1 crops 14, mask crops 15 | 13 s | eta 21 min
+[91/182] 00_ee4053dfbfad_lower: stage1 crops 14, mask crops 14 | 13 s | eta 21 min
+[92/182] 00_ee4053dfbfad_upper: stage1 crops 14, mask crops 14 | 13 s | eta 21 min
+[93/182] 00_f0bf6c310aea_lower: stage1 crops 14, mask crops 14 | 13 s | eta 21 min
+[94/182] 00_f0bf6c310aea_upper: stage1 crops 14, mask crops 14 | 13 s | eta 20 min
+[95/182] 00_f3954a86e7b7_lower: stage1 crops 14, mask crops 14 | 14 s | eta 20 min
+[96/182] 00_f3954a86e7b7_upper: stage1 crops 14, mask crops 14 | 14 s | eta 20 min
+[97/182] 00_f827a4d770dd_lower: stage1 crops 14, mask crops 14 | 15 s | eta 20 min
+[98/182] 00_f827a4d770dd_upper: stage1 crops 14, mask crops 14 | 14 s | eta 19 min
+[99/182] 00_fbee5024a3d0_upper: stage1 crops 14, mask crops 14 | 13 s | eta 19 min
+[100/182] 00_fc8036acdb8e_upper: stage1 crops 14, mask crops 14 | 14 s | eta 19 min
+[101/182] 00_fd3d99c9a59d_lower: stage1 crops 14, mask crops 14 | 13 s | eta 19 min
+[102/182] 00_fee1086ee67b_upper: stage1 crops 14, mask crops 14 | 14 s | eta 18 min
+[103/182] 01_00fc1ce32d8e_lower: stage1 crops 12, mask crops 11 | 12 s | eta 18 min
+[104/182] 01_00fc1ce32d8e_upper: stage1 crops 13, mask crops 13 | 14 s | eta 18 min
+[105/182] 01_25105081645e_lower: stage1 crops 12, mask crops 13 | 13 s | eta 18 min
+[106/182] 01_6e79b32ccddf_lower: stage1 crops 13, mask crops 13 | 13 s | eta 17 min
+[107/182] 01_9bbfdd5c99a3_upper: stage1 crops 13, mask crops 13 | 14 s | eta 17 min
+[108/182] 01_a6754513c58b_lower: stage1 crops 13, mask crops 12 | 13 s | eta 17 min
+[109/182] 01_a7c5f4e4048a_upper: stage1 crops 13, mask crops 12 | 11 s | eta 17 min
+[110/182] 01_b12f922edd6a_lower: stage1 crops 12, mask crops 14 | 13 s | eta 17 min
+[111/182] 01_bc62d1858428_upper: stage1 crops 13, mask crops 13 | 14 s | eta 16 min
+[112/182] 01_caf5aec126a6_upper: stage1 crops 13, mask crops 13 | 14 s | eta 16 min
+[113/182] 01_e7ed63ed9998_upper: stage1 crops 13, mask crops 13 | 13 s | eta 16 min
+[114/182] 01_ed5bd6b1804a_lower: stage1 crops 13, mask crops 13 | 13 s | eta 16 min
+[115/182] 01_fee1086ee67b_lower: stage1 crops 13, mask crops 13 | 14 s | eta 15 min
+[116/182] 02_11ad532673bd_lower: stage1 crops 12, mask crops 12 | 12 s | eta 15 min
+[117/182] 02_11ad532673bd_upper: stage1 crops 12, mask crops 11 | 12 s | eta 15 min
+[118/182] 02_1fe885e9d79e_lower: stage1 crops 12, mask crops 12 | 12 s | eta 15 min
+[119/182] 02_1fe885e9d79e_upper: stage1 crops 12, mask crops 12 | 11 s | eta 14 min
+[120/182] 02_21877216d871_upper: stage1 crops 12, mask crops 12 | 13 s | eta 14 min
+[121/182] 02_2e51a60d36ed_lower: stage1 crops 10, mask crops 12 | 12 s | eta 14 min
+[122/182] 02_4436b44ff95b_lower: stage1 crops 12, mask crops 12 | 12 s | eta 14 min
+[123/182] 02_5c948ff19193_upper: stage1 crops 12, mask crops 12 | 11 s | eta 13 min
+[124/182] 02_6898c97daf6d_upper: stage1 crops 12, mask crops 12 | 12 s | eta 13 min
+[125/182] 02_96ef315afbf7_upper: stage1 crops 12, mask crops 12 | 13 s | eta 13 min
+[126/182] 02_9db11bc80eac_lower: stage1 crops 12, mask crops 11 | 12 s | eta 13 min
+[127/182] 02_dccbc7f81bb6_lower: stage1 crops 12, mask crops 12 | 12 s | eta 12 min
+[128/182] 02_dccbc7f81bb6_upper: stage1 crops 12, mask crops 12 | 13 s | eta 12 min
+[129/182] 02_e7ed63ed9998_lower: stage1 crops 12, mask crops 12 | 11 s | eta 12 min
+[130/182] 03_6aaeb2391cea_lower: stage1 crops 12, mask crops 12 | 13 s | eta 12 min
+[131/182] 03_d6e11a0b9418_lower: stage1 crops 11, mask crops 11 | 12 s | eta 12 min
+[132/182] 04_258591449d49_upper: stage1 crops 11, mask crops 10 | 11 s | eta 11 min
+[133/182] 04_981a92daa183_upper: stage1 crops 8, mask crops 11 | 11 s | eta 11 min
+[134/182] 10_0541753d1720_lower: stage1 crops 15, mask crops 16 | 14 s | eta 11 min
+[135/182] 10_07bced8b3ccd_lower: stage1 crops 15, mask crops 16 | 13 s | eta 11 min
+[136/182] 10_08137ee259a1_lower: stage1 crops 14, mask crops 16 | 12 s | eta 10 min
+[137/182] 10_08137ee259a1_upper: stage1 crops 14, mask crops 16 | 12 s | eta 10 min
+[138/182] 10_19e33172b9a9_lower: stage1 crops 14, mask crops 15 | 13 s | eta 10 min
+[139/182] 10_1fec5153de87_upper: stage1 crops 14, mask crops 16 | 13 s | eta 10 min
+[140/182] 10_24c89bfc9213_lower: stage1 crops 12, mask crops 14 | 11 s | eta 9 min
+[141/182] 10_24da85cb4852_lower: stage1 crops 13, mask crops 16 | 13 s | eta 9 min
+[142/182] 10_24da85cb4852_upper: stage1 crops 13, mask crops 15 | 13 s | eta 9 min
+[143/182] 10_45486511fd29_lower: stage1 crops 14, mask crops 16 | 14 s | eta 9 min
+[144/182] 10_45486511fd29_upper: stage1 crops 15, mask crops 16 | 14 s | eta 9 min
+[145/182] 10_45f41043c577_upper: stage1 crops 15, mask crops 15 | 13 s | eta 8 min
+[146/182] 10_5bb929f2b696_upper: stage1 crops 15, mask crops 16 | 14 s | eta 8 min
+[147/182] 10_60bf5d014629_lower: stage1 crops 15, mask crops 16 | 14 s | eta 8 min
+[148/182] 10_749ec1301a3f_lower: stage1 crops 13, mask crops 16 | 13 s | eta 8 min
+[149/182] 10_7a0ab04d6e51_lower: stage1 crops 13, mask crops 15 | 13 s | eta 7 min
+[150/182] 10_7c6ca0b5d8e3_lower: stage1 crops 13, mask crops 14 | 13 s | eta 7 min
+[151/182] 10_8ea5c177f208_lower: stage1 crops 15, mask crops 15 | 15 s | eta 7 min
+[152/182] 10_8ea5c177f208_upper: stage1 crops 15, mask crops 16 | 15 s | eta 7 min
+[153/182] 10_9aec21124ff7_upper: stage1 crops 15, mask crops 16 | 14 s | eta 7 min
+[154/182] 10_ab19dc556819_lower: stage1 crops 14, mask crops 16 | 14 s | eta 6 min
+[155/182] 10_ab19dc556819_upper: stage1 crops 14, mask crops 16 | 14 s | eta 6 min
+[156/182] 10_b12f922edd6a_upper: stage1 crops 15, mask crops 14 | 14 s | eta 6 min
+[157/182] 10_b150f6af8c8f_upper: stage1 crops 15, mask crops 16 | 14 s | eta 6 min
+[158/182] 10_c521ff793cc8_lower: stage1 crops 13, mask crops 16 | 13 s | eta 5 min
+[159/182] 10_c5707e697250_lower: stage1 crops 15, mask crops 16 | 14 s | eta 5 min
+[160/182] 10_cb0c478c18af_lower: stage1 crops 15, mask crops 16 | 13 s | eta 5 min
+[161/182] 10_cb0c478c18af_upper: stage1 crops 15, mask crops 16 | 13 s | eta 5 min
+[162/182] 10_cf45417c359d_lower: stage1 crops 15, mask crops 15 | 14 s | eta 4 min
+[163/182] 10_d3bb17d738bc_lower: stage1 crops 14, mask crops 15 | 12 s | eta 4 min
+[164/182] 10_d3bb17d738bc_upper: stage1 crops 15, mask crops 16 | 13 s | eta 4 min
+[165/182] 11_46a680e3b7c3_upper: stage1 crops 14, mask crops 15 | 14 s | eta 4 min
+[166/182] 11_5e052a32b74c_upper: stage1 crops 15, mask crops 15 | 14 s | eta 4 min
+[167/182] 11_750984aed1b1_lower: stage1 crops 14, mask crops 13 | 12 s | eta 3 min
+[168/182] 11_a7c5f4e4048a_lower: stage1 crops 15, mask crops 14 | 12 s | eta 3 min
+[169/182] 11_b0c45a680df9_upper: stage1 crops 14, mask crops 14 | 12 s | eta 3 min
+[170/182] 11_b63864b36bbe_lower: stage1 crops 14, mask crops 15 | 14 s | eta 3 min
+[171/182] 11_ec78f70628b1_lower: stage1 crops 14, mask crops 14 | 12 s | eta 2 min
+[172/182] 12_0b7e203d92f3_upper: stage1 crops 14, mask crops 14 | 13 s | eta 2 min
+[173/182] 12_24e7afe39be9_upper: stage1 crops 14, mask crops 14 | 13 s | eta 2 min
+[174/182] 12_59eb5b29b9ed_upper: stage1 crops 14, mask crops 14 | 13 s | eta 2 min
+[175/182] 12_75c2cc69b60d_lower: stage1 crops 14, mask crops 14 | 13 s | eta 2 min
+[176/182] 12_7808f20b8041_lower: stage1 crops 12, mask crops 11 | 11 s | eta 1 min
+[177/182] 12_b5cea9e5c2b9_upper: stage1 crops 13, mask crops 13 | 11 s | eta 1 min
+[178/182] 12_c9c48a788c1c_lower: stage1 crops 11, mask crops 14 | 11 s | eta 1 min
+[179/182] 12_c9c48a788c1c_upper: stage1 crops 13, mask crops 13 | 11 s | eta 1 min
+[180/182] 13_19e33172b9a9_upper: stage1 crops 13, mask crops 13 | 12 s | eta 0 min
+[181/182] 13_933621f08c70_lower: stage1 crops 13, mask crops 14 | 12 s | eta 0 min
+[182/182] 14_4f3363b79223_lower: stage1 crops 11, mask crops 11 | 11 s | eta 0 min
+
+End-to-end validation: 182 scans, match threshold 4.0 mm
+
+method                                  recall  extra   mean  median  <=1mm  <=2mm <=1mm/allGT  Mesi  Dist  Cusp  Faci  Ling  label
+baseline + stage1 crops (argmax)         0.972      8  1.182   0.798  0.581  0.848       0.565  1.47  1.45  0.56  0.94  1.48      -
+E1 + mask crops (argmax)                 0.994     11  0.605   0.413  0.863  0.970       0.858  0.83  0.73  0.40  0.53  0.53  0.977
+E1 + mask crops (integral)               0.994     11  0.611   0.439  0.872  0.973       0.867  0.79  0.71  0.39  0.59  0.58  0.977
+E1 + stage1 crops (argmax)               0.972      8  1.248   0.804  0.581  0.836       0.565  1.52  1.54  0.59  0.99  1.60      -
+baseline + mask crops (argmax)           0.994     11  0.588   0.401  0.870  0.971       0.864  0.80  0.71  0.40  0.51  0.52      -
+
+Per dentition type: mean error mm (recall)
+method                                            00            01            02            03            04            10            11            12            13            14
+baseline + stage1 crops (argmax)        1.057 (0.99)  1.352 (0.98)  1.191 (0.99)  1.406 (1.00)  2.209 (0.89)  1.349 (0.91)  1.544 (0.98)  1.306 (0.96)  1.276 (1.00)  1.425 (1.00)
+E1 + mask crops (argmax)                0.543 (1.00)  0.674 (0.97)  0.624 (0.98)  1.145 (0.95)  1.664 (1.00)  0.640 (0.99)  0.743 (0.98)  0.655 (0.98)  0.599 (1.00)  1.228 (1.00)
+E1 + mask crops (integral)              0.551 (1.00)  0.675 (0.97)  0.630 (0.98)  1.144 (0.95)  1.691 (1.00)  0.644 (0.99)  0.722 (0.98)  0.666 (0.98)  0.627 (1.00)  1.264 (1.00)
+E1 + stage1 crops (argmax)              1.099 (0.99)  1.431 (0.98)  1.292 (0.99)  1.369 (1.00)  2.011 (0.89)  1.443 (0.91)  1.704 (0.98)  1.462 (0.96)  1.356 (1.00)  1.534 (1.00)
+baseline + mask crops (argmax)          0.521 (1.00)  0.704 (0.97)  0.617 (0.98)  1.016 (0.95)  1.943 (1.00)  0.623 (0.99)  0.700 (0.98)  0.620 (0.98)  0.669 (1.00)  1.081 (1.00)
+        scans per type: 00: 102, 01: 13, 02: 14, 03: 2, 04: 2, 10: 31, 11: 7, 12: 8, 13: 2, 14: 1
+
+written D:\Sanjay\Keerthi_intern\ToothLDfiles\Tooth_ios\results\end_to_end\summary.json
